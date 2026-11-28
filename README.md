@@ -6,8 +6,8 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=560&lines=Desarrollador+de+Software+%26+Web;Java+%7C+SQL+%7C+JavaScript+%7C+TypeScript;APIs+RESTful+%26+Bases+de+Datos+Relacionales;Abierto+a+nuevas+oportunidades+laborales)](https://git.io/typing-svg)
 
 <p>
-  <a href="https://www.linkedin.com/in/[jose-de-jesus-aguilera-cebreros-457a67259/]"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:[a21490516@itmexicali.edu.mx]"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/jose-de-jesus-aguilera-cebreros-457a67259/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://mail.google.com/mail/?view=cm&to=a21490516@itmexicali.edu.mx" target="_blank"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 </div>
@@ -18,10 +18,10 @@
 
 Desarrollador enfocado en **desarrollo de software, backend y aplicaciones web**, con experiencia en diseño de bases de datos relacionales, construcción de APIs RESTful y desarrollo frontend. Me interesa escribir código limpio, bien estructurado y seguir buenas prácticas del ciclo de vida del software (**SDLC** y **QA Testing**).
 
-- 🌍 Ubicación: **[Tu Ciudad, País]**
-- 💼 Disponibilidad: **Abierto a oportunidades Junior / Trainee / Prácticas**
+- 🌍 Ubicación: **[Mexico]**
+- 💼 Disponibilidad: **Abierto a oportunidades de trabajo**
 - 🌱 Actualmente aprendiendo: **C# / .NET** (Microsoft Learn) y construyendo **[Wifi-Advisor](https://github.com/Jose-ac21/Wifi-Advisor)**
-- 📫 Contacto directo: **[tu-correo@ejemplo.com]**
+- 📫 Contacto directo: **[a21490516@itmexicali.edu.mx]**
 
 ---
 
