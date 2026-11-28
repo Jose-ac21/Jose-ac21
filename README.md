@@ -21,7 +21,7 @@ Desarrollador enfocado en **desarrollo de software, backend y aplicaciones web**
 - 🌍 Ubicación: **[Mexico]**
 - 💼 Disponibilidad: **Abierto a oportunidades de trabajo**
 - 🌱 Actualmente aprendiendo: **C# / .NET** (Microsoft Learn) y construyendo **[Wifi-Advisor](https://github.com/Jose-ac21/Wifi-Advisor)**
-- 📫 Contacto directo: **[a21490516@itmexicali.edu.mx]**
+- 📫 Contacto directo: **a21490516@itmexicali.edu.mx**
 
 ---
 
