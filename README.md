@@ -81,8 +81,8 @@ Desarrollador enfocado en **desarrollo de software, backend y aplicaciones web**
 
 | Proyecto | Descripción | Tecnologías | Enlace |
 | :--- | :--- | :--- | :--- |
-| **Wifi-Advisor** | *[Encuentra la red mas rapida para tu movil]* | `TypeScript` | [Ver repo](https://github.com/Jose-ac21/Wifi-Advisor) |
-| **GamingZA** | *[Proyecto escolar con tematica de videojuegos]* | `CSS` `HTML` | [Ver repo](https://github.com/Jose-ac21/GamingZA) |
+| **Wifi-Advisor** | *Encuentra la red mas rapida para tu movil* | `TypeScript` | [Ver repo](https://github.com/Jose-ac21/Wifi-Advisor) |
+| **GamingZA** | *Proyecto escolar con tematica de videojuegos* | `CSS` `HTML` | [Ver repo](https://github.com/Jose-ac21/GamingZA) |
 | **Calculadora & Conversor** | Calculadora interactiva con conversor de unidades de longitud | `JavaScript` `HTML` `CSS` | [Ver repo](https://github.com/Jose-ac21/Calculadora-con-conversor-de-longitud) |
 | **Página Web Responsiva** | Diseño web adaptable a distintos tamaños de pantalla | `CSS` `HTML` | [Ver repo](https://github.com/Jose-ac21/Pagina-Web-Responsiva) |
 | **Amigo Secreto (Alura)** | Aplicación web para sorteo aleatorio de amigo secreto | `HTML` `JavaScript` `CSS` | [Ver repo](https://github.com/Jose-ac21/Amigo-Secreto-ALURA) |
